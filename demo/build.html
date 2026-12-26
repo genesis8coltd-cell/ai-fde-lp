@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>AI開発の状況｜AI/FDEコース 学習システムのデモ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 3 44 42'%3E%3Cpath d='M9 4v40' stroke='%23002147' stroke-width='2'/%3E%3Cpath d='M14 4h30l-6 9H14z' fill='%23002147'/%3E%3Cpath d='M14 19.5h20l-6 9H14z' fill='%232A63A8'/%3E%3Cpath d='M14 35h10l-6 9h-4z' fill='%238DB9E6'/%3E%3C/svg%3E">
+<script src="page.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&family=Shippori+Mincho:wght@600&family=Source+Serif+4:wght@500&display=swap">
+<style>
+body{margin:0}
+a{color:#2A63A8}a:hover{color:#002147}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3F86D0;outline-offset:2px}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F0F5FA; color: #002147; font-family: 'IBM Plex Sans JP', 'Hiragino Sans', sans-serif; font-size: 16px; line-height: 1.75; word-break: auto-phrase">
+<header style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 22px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 14px; color: #002147; text-decoration: none">
+<svg aria-hidden="true" width="36" height="42" viewBox="8 3 36 42" style="flex: none"><path d="M9 4v40" fill="none" stroke="#002147" stroke-width="2"></path><path d="M14 4h30l-6 9H14z" fill="#002147"></path><path d="M14 19.5h20l-6 9H14z" fill="#2A63A8"></path><path d="M14 35h10l-6 9h-4z" fill="#8DB9E6"></path></svg>
+<span style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 27px; line-height: 1.1">AI/FDEコース</span></a>
+<div style="display: flex; align-items: center; gap: 12px"><div style="text-align: right; line-height: 1.4"><div style="font-weight: 700; font-size: 15px">佐藤 美咲</div><div style="font-size: 13px">総務部・中級編を受講中</div></div><span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #D6E4F2; display: flex; align-items: center; justify-content: center; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 18px">佐</span></div>
+</div></header>
+<nav aria-label="メイン" style="background: #002147"><div style="max-width: 1200px; margin: 0 auto; display: flex; border-right: 1px solid #4D6480"><a href="index.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">ホーム</a><a href="beginner.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">初級編</a><a href="intermediate.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">中級編</a><a href="advanced.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">上級編</a><a href="lesson.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">レッスン</a><a href="report.html" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: transparent; color: #FFFFFF; font-weight: 400; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">レポート</a><a href="agent.html" aria-current="page" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #BFD2E6; color: #002147; font-weight: 700; text-decoration: none; font-size: clamp(12px, 3.3vw, 15px); white-space: nowrap; border-left: 1px solid #4D6480">AI相談</a></div></nav>
+<main style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 0 20px 48px; display: flex; flex-direction: column; gap: 20px">
+<div style="margin-bottom: -20px"><nav aria-label="パンくず" style="padding: 14px 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 4px 12px"><a href="index.html">ホーム</a><span aria-hidden="true">›</span><a href="agent.html">AI相談</a><span aria-hidden="true">›</span><strong>AI開発の状況</strong></nav></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h1 style="margin: 0; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: clamp(27px, 3.2vw, 36px); line-height: 1.4">AI開発の状況</h1><p style="margin: 0; max-width: 44em">AIが設計・実装・テストを進め、人が承認した変更だけを本番に反映します。</p></div>
+<section style="background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,33,71,.12); padding: clamp(20px, 3vw, 32px); display: flex; flex-direction: column; gap: 22px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px 24px"><div style="flex: 1 1 320px; min-width: 0"><h2 style="margin: 0; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 26px; line-height: 1.4; overflow-wrap: anywhere">{{ title }}</h2><p style="margin: 4px 0 0; overflow-wrap: anywhere">{{ detail }}</p></div><div role="status" style="background: #002147; color: #FFFFFF; border-radius: 4px; padding: 4px 14px; font-weight: 700">{{ status }}</div></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px"><sc-for list="{{ stages }}" as="g" hint-placeholder-count="6"><li style="background: {{ g.bg }}; color: {{ g.fg }}; border-radius: 8px; padding: 12px 14px"><div style="font-size: 14px">{{ g.who }}</div><div style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 19px; line-height: 1.5">{{ g.name }}</div><div style="font-size: 14px">{{ g.s }}</div></li></sc-for></ol>
+<div style="background: #F0F5FA; border-radius: 8px; padding: 18px 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px"><div><h3 style="margin: 0; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 21px; line-height: 1.45">{{ head }}</h3><p style="margin: 6px 0 0">{{ text }}</p></div>
+<sc-if value="{{ hasNote }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-weight: 700">{{ note }}</p></sc-if>
+<sc-if value="{{ showChecks }}" hint-placeholder-val="{{ true }}"><div style="width: 100%"><strong>{{ checkHead }}</strong><ul style="margin: 6px 0 0; padding-left: 1.3em"><sc-for list="{{ checks }}" as="c" hint-placeholder-count="3"><li>{{ c }}</li></sc-for></ul><p style="margin: 10px 0 0"><strong>使うデータ</strong>　{{ data }}<br><strong>リスクの区分</strong>　{{ level }}</p></div></sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><sc-for list="{{ actions }}" as="b" hint-placeholder-count="2"><button type="button" onClick="{{ b.go }}" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; padding: 8px 24px; border: 0; border-radius: 32px; font: inherit; font-size: 16px; text-decoration: none; cursor: pointer; border: 1px solid #002147; background: {{ b.bg }}; color: {{ b.fg }}">{{ b.label }}</button></sc-for></div><span style="font-size: 14px">デモのため、実際のコードやシステムは変更しません。</span></div></section>
+<section style="background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,33,71,.12); padding: clamp(20px, 3vw, 32px)"><h2 style="margin: 0; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 26px; line-height: 1.4">AIに任せる範囲</h2><p style="margin: 6px 0 0">変更の種類で、承認の重さを変えます。どの区分でも、本番への反映には人の承認が要ります。</p><div style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px"><div style="background: #F0F5FA; border-radius: 8px; padding: 18px 20px"><div style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 20px; line-height: 1.5">低：見た目と文言</div><div style="margin-top: 6px">画面の文章、並び順、色など、データに触れない変更</div><div style="margin-top: 10px; font-weight: 700">承認者1人が承認</div></div><div style="background: #F0F5FA; border-radius: 8px; padding: 18px 20px"><div style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 20px; line-height: 1.5">中：データと通知</div><div style="margin-top: 6px">受講記録の集計や出力、メールの送信など</div><div style="margin-top: 10px; font-weight: 700">承認者とデータ責任者の2人が承認</div></div><div style="background: #F0F5FA; border-radius: 8px; padding: 18px 20px"><div style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 20px; line-height: 1.5">対象外：AIは変更しない</div><div style="margin-top: 6px">ログインと権限、データの削除、支払い、操作の記録、AI自身のルール</div><div style="margin-top: 10px; font-weight: 700">人が設計し、人が変更</div></div></div></section>
+<section style="background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,33,71,.12); padding: clamp(20px, 3vw, 32px)"><h2 style="margin: 0; font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 26px; line-height: 1.4">自社システムとのつなぎ方</h2><p style="margin: 6px 0 0">AIに本番を直接触らせず、開発環境だけで作業させます。つなぐ前に、次の4つを決めます。</p>
+<div style="overflow-x: auto; margin-top: 16px"><table class="t" style="width: 100%; min-width: 720px"><thead><tr><th scope="col" style="width: 21%; padding: 12px; text-align: left; background: #BFD2E6; font-size: 15px">つなぐ先</th><th scope="col" style="width: 33%; padding: 12px; text-align: left; background: #BFD2E6; font-size: 15px">AIにさせること</th><th scope="col" style="width: 32%; padding: 12px; text-align: left; background: #BFD2E6; font-size: 15px">AIにさせないこと</th><th scope="col" style="width: 14%; padding: 12px; text-align: left; background: #BFD2E6; font-size: 15px">状態</th></tr></thead><tbody><tr><th scope="row" style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400; font-weight: 700">ソースコード</th><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">読み取り、作業用の写しへの変更、変更案の提出</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">本番用のコードへの直接の書き込み</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">未設定</td></tr><tr><th scope="row" style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400; font-weight: 700">開発環境</th><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">起動、動作の確認、テストの実行</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">本番環境への接続</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">未設定</td></tr><tr><th scope="row" style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400; font-weight: 700">データとAPI</th><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">個人情報を除いた見本データの利用</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">本番データの変更と持ち出し</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">未設定</td></tr><tr><th scope="row" style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400; font-weight: 700">承認と反映</th><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">承認者への通知、反映の準備</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">承認、承認なしの反映</td><td style="padding: 14px 12px; border-bottom: 1px solid #BFD2E6; text-align: left; font-weight: 400">未設定</td></tr></tbody></table></div></section>
+</main>
+<footer style="background: #002147; color: #FFFFFF"><div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: 32px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center"><span style="font-family: 'Source Serif 4', 'Shippori Mincho', 'Hiragino Mincho ProN', serif; font-weight: 500; font-size: 22px">AI/FDEコース</span><span style="font-size: 14px">デモ画面です。受講者と受講記録はサンプルです。</span></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1945}}'>
+const SAMPLE = { title: '未受講者への自動リマインド', detail: '毎週月曜の朝／本人だけ', checks: ['決めた時刻に、対象の人だけに届く', '受講を終えた人には届かない', '送った記録が残る'], data: '受講記録とメールアドレス（読み取り）', level: '中：承認者とデータ責任者の2人が承認' };
+const STAGES = [
+['依頼', '人', '依頼書を受け付けました', '対話でまとめた依頼書です。できたと言える条件が、このあとのテストの基準になります。', '設計を始める'],
+['設計', 'AI', '変える場所と影響を洗い出しています', 'ソースコードを読み、変更の計画とリスクの区分をまとめます。対象外の変更が含まれるときは、ここで止めて人に返します。', '実装へ進む'],
+['実装', 'AI', '開発環境でコードを書いています', '本番と切り離した写しの上で変更します。何をなぜ変えたかを、変更ごとに記録します。', 'テストへ進む'],
+['テスト', 'AI', '依頼書の条件で確かめています', '条件を1つずつテストにし、今ある機能が壊れていないかも確かめます。不合格なら、実装に戻って直します。', '承認を依頼する'],
+['承認', '人', '承認者の確認を待っています', '変更の内容とテストの結果を見て、反映するか差し戻すかを人が決めます。', ''],
+['反映', '仕組み', '本番に反映しました', '承認した人と日時を記録しました。問題があれば、前の版に戻せます。', '']
+];
+class Component extends DCLogic {
+state = { cur: 4, note: '', req: this.load() };
+load() {
+try { const r = JSON.parse(localStorage.getItem('fde-request')); if (r && r.title && Array.isArray(r.checks)) return r; } catch (e) { /* 保存がなければ見本を使う */ }
+return SAMPLE;
+}
+renderVals() {
+const { cur, note, req } = this.state;
+const g = STAGES[cur];
+const go = (n, m) => () => this.setState({ cur: n, note: m || '' });
+const main = (label, f) => ({ label, go: f, bg: '#002147', fg: '#FFFFFF' });
+const sub = (label, f) => ({ label, go: f, bg: '#FFFFFF', fg: '#002147' });
+const actions = cur < 4 ? [main(g[4], go(cur + 1))] : cur === 4 ? [main('承認して反映する', go(5)), sub('動きが依頼と違うので差し戻す', go(2, '差し戻しの理由：動きが依頼と違う')), sub('範囲を見直すので差し戻す', go(1, '差し戻しの理由：対象の範囲を見直す'))] : [sub('前の版に戻す', go(4, '前の版に戻しました。もう一度確認してください。')), sub('最初の工程から見る', go(0))];
+return {
+title: req.title, detail: req.detail, data: req.data, level: req.level, checks: req.checks,
+status: cur === 4 ? '承認待ち' : cur === 5 ? '反映済み' : g[0] + 'の工程',
+stages: STAGES.map((x, i) => ({ name: x[0], who: x[1] + (x[1] === '仕組み' ? 'が行う' : 'が担当'), s: i < cur || cur === 5 ? '完了' : i === cur ? (i === 4 ? '確認待ち' : '進行中') : 'これから', bg: i === cur ? '#002147' : i < cur ? '#BFD2E6' : '#F0F5FA', fg: i === cur ? '#FFFFFF' : '#002147' })),
+head: g[2], text: g[3], hasNote: note !== '', note, showChecks: cur === 0 || cur >= 3, checkHead: cur >= 4 ? 'テストで合格した条件（見本）' : 'できたと言える条件', actions
+};
+}
+}
+</script>
+</body>
+</html>
